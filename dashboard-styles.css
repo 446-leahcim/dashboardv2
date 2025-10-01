@@ -1,0 +1,192 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    padding: 20px;
+    width: 1480px;
+    height: 25px;
+    background-color: rgb(35, 35, 69);
+    display: flex;
+    align-items: center;
+    font-size: larger;
+    color: azure;
+}
+.header-left{
+    margin: 10px;
+    padding: 20px;
+    display: flex;
+    float: left;
+    justify-content: center;
+    align-self: center;
+}
+.header-right{
+    margin: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content:end;
+    align-self:center;
+    justify-self: end;
+}
+.left-container{
+    padding: 10px;
+    width: 200px;
+    height: auto; 
+    display: flex;
+    background-color: rgb(26, 26, 84);
+    justify-content: start;
+    flex-wrap: wrap;
+    flex-direction: column;
+    float: left;
+}
+#Dashboard{
+    margin: 10px;
+    width: 195px;
+    height: 50px;
+    border: 3px solid transparent;
+    background-color: aqua;
+    font-size: x-large;
+    color: azure;
+    }
+#products2{
+    width: 250px;
+    height: 50px;
+    border: 3px solid transparent;
+    font-size: x-large;
+    color: azure;
+    }
+#orders2{
+    margin: 10px;
+     width: 250px;
+    height: 50px;
+    border: 3px solid transparent;
+    font-size: x-large;
+    color: azure;
+    }
+ #customers2{
+    margin: 10px;
+     width: 250px;
+    height: 50px;
+    border: 3px solid transparent;
+    font-size: x-large;
+    color: azure;
+    }
+#analytics{
+    margin: 10px;
+     width: 250px;
+    height: 50px;
+    border: 3px solid transparent;
+    font-size: x-large;
+    color: azure;
+    }
+#settings{
+ margin: 10px;
+    width: 250px;
+    height: 50px;
+    border: 3px solid transparent;
+    font-size: x-large;
+    color: azure;
+    }
+.container{
+    width: 1250px;
+    height: auto;
+    border: 0px solid transparent;
+    background-color: azure;
+    display: flex;
+    flex-direction: row;
+    float: right;
+    flex-wrap: wrap;
+}
+.total-sales{
+    margin: 15px;
+    padding: 20px;
+    width: 200px;
+    height: 100px;
+    border: 0px solid transparent;
+    background-color: white;
+    box-shadow: 2px 2px 5px black;
+    border-radius: 10px;
+}
+.orders{
+    margin: 15px;
+    padding: 20px;
+    width: 200px;
+    height: 100px;
+    border: 0px solid transparent;
+    background-color: white;
+    box-shadow: 2px 2px 5px black;
+    border-radius: 10px;
+}
+.customers{
+    margin: 15px;
+    padding: 20px;
+    width: 200px;
+    height: 100px;
+    border: 0px solid transparent;
+    background-color: white;
+    box-shadow: 2px 2px 5px black;
+    border-radius: 10px;
+}
+.products1{
+    margin: 15px;
+    padding: 20px;
+    width: 200px;
+    height: 100px;
+    border: 0px solid transparent;
+    background-color: white;
+    box-shadow: 2px 2px 5px black;
+    border-radius: 10px;
+}
+.sales-overview{
+    margin: 15px;
+    padding: 20px;
+    width: 600px;
+    height: 250px;
+    border: 0px solid transparent;
+    background-color: azure;
+    background:linear-gradient(to left, rgb(0, 255, 13), rgb(0, 238, 255)) ;
+    box-shadow: 2px 2px 5px black;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.top-products{
+    margin: 15px;
+    padding: 20px;
+    width: 350px;
+    height: 250px;
+    border: 0px solid transparent;
+    background-color: white;
+    box-shadow: 2px 2px 5px black;
+    border-radius: 10px;
+}
+.recent-orders{
+    margin: 15px ;
+    padding: 20px;
+    width: 1025px;
+    height: 250px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px black;
+}
+.ploo{
+    margin:5px;
+    padding: 10px;
+    border-bottom: 3px solid black;
+}
+.thing{
+    font-size: larger ;
+}
+footer{
+    padding: 20px;
+    width: 1480px;
+    height: 25px;
+    background-color: rgb(35, 35, 69);
+    display: flex;
+    flex-direction: row;
+   justify-content: center;
+   color: azure;
+}
+main{
+    display: flex;
+}
